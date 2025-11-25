@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(RAILWAY_TOKEN=\"d2893932-ab08-4349-8946-3383667f58ac\" railway whoami:*)",
+      "Bash(RAILWAY_API_TOKEN=\"d2893932-ab08-4349-8946-3383667f58ac\" railway whoami:*)",
+      "Bash(railway up:*)",
+      "Bash(railway status:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
